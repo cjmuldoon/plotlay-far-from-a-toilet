@@ -1,0 +1,145 @@
+{
+ "data_date": "2026-12-01",
+ "toilets_listed": 25256,
+ "area": "mainland Australia and Tasmania",
+ "cell_km": 5,
+ "land_km2": 7656379,
+ "cells": 343385,
+ "beyond": [
+  {
+   "km": 25,
+   "km2": 5448253,
+   "pct": 71.2
+  },
+  {
+   "km": 50,
+   "km2": 3857543,
+   "pct": 50.4
+  },
+  {
+   "km": 100,
+   "km2": 2144121,
+   "pct": 28
+  },
+  {
+   "km": 200,
+   "km2": 859438,
+   "pct": 11.2
+  },
+  {
+   "km": 400,
+   "km2": 19472,
+   "pct": 0.3
+  }
+ ],
+ "median_km": 50.6,
+ "mean_km": 82.1,
+ "remotest": {
+  "lat": -22.56024,
+  "lng": 124.94175,
+  "km": 439.2,
+  "nearest": {
+   "lat": -21.32859015,
+   "lng": 120.90037539,
+   "name": "Ripon Hills Road Rest Area, Marble Bar WA"
+  },
+  "within_m": 50
+ },
+ "method": "Straight-line (geodesic) distance from the centre of each cell to the nearest point, on the WGS84 ellipsoid. Not a road distance or a travel time.",
+ "check_2_5km": {
+  "cells": 1373511,
+  "beyond": [
+   {
+    "km": 10,
+    "km2": 6796897,
+    "pct": 88.8
+   },
+   {
+    "km": 25,
+    "km2": 5448436,
+    "pct": 71.2
+   },
+   {
+    "km": 50,
+    "km2": 3858331,
+    "pct": 50.4
+   },
+   {
+    "km": 100,
+    "km2": 2144810,
+    "pct": 28
+   },
+   {
+    "km": 200,
+    "km2": 860105,
+    "pct": 11.2
+   },
+   {
+    "km": 400,
+    "km2": 19505,
+    "pct": 0.3
+   }
+  ],
+  "median_km": 50.6,
+  "remotest": {
+   "lat": -22.56024,
+   "lng": 124.94175,
+   "km": 439.2,
+   "nearest": {
+    "lat": -21.32859015,
+    "lng": 120.90037539,
+    "name": "Ripon Hills Road Rest Area, Marble Bar WA",
+    "key": "60531"
+   },
+   "within_m": 50
+  }
+ },
+ "open_24h_only": {
+  "points": 11414,
+  "beyond": [
+   {
+    "km": 10,
+    "km2": 6874156,
+    "pct": 89.8
+   },
+   {
+    "km": 25,
+    "km2": 5621212,
+    "pct": 73.4
+   },
+   {
+    "km": 50,
+    "km2": 4136409,
+    "pct": 54
+   },
+   {
+    "km": 100,
+    "km2": 2426637,
+    "pct": 31.7
+   },
+   {
+    "km": 200,
+    "km2": 1088624,
+    "pct": 14.2
+   },
+   {
+    "km": 400,
+    "km2": 161413,
+    "pct": 2.1
+   }
+  ],
+  "median_km": 56.3,
+  "remotest": {
+   "lat": -23.92245,
+   "lng": 125.60636,
+   "km": 562.6,
+   "nearest": {
+    "lat": -21.32859015,
+    "lng": 120.90037539,
+    "name": "Ripon Hills Road Rest Area, Marble Bar WA",
+    "key": "60531"
+   },
+   "within_m": 50
+  }
+ }
+}

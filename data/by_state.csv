@@ -1,0 +1,9 @@
+state,land_km2,beyond_100km_pct,beyond_50km_pct,median_km,max_km
+Northern Territory,1335025,46.4,75.0,93.5,344.6
+Western Australia,2522713,42.7,64.1,77.9,438.6
+South Australia,977837,34.3,61.6,69.0,368.1
+Queensland,1727409,6.4,32.4,35.8,196.8
+Australian Capital Territory,2356,0.0,0.0,2.5,13.1
+New South Wales,799941,0.0,9.6,16.8,110.7
+Tasmania,63609,0.0,0.0,8.2,46.2
+Victoria,227485,0.0,0.0,7.0,38.8
